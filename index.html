@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice Arithmétique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulaire de calcul arithmétique</h1>
+        
+        <!-- Formulaire -->
+        <form id="calcForm">
+            <label for="num1">Nombre 1 :</label>
+            <input type="text" id="num1" name="num1" required>
+            
+            <label for="num2">Nombre 2 :</label>
+            <input type="text" id="num2" name="num2" required>
+            
+            <button type="submit">Calculer</button>
+        </form>
+
+        <!-- Zone des résultats -->
+        <div id="results">
+            <h2>Résultats :</h2>
+            <p id="sum"></p>
+            <p id="difference"></p>
+            <p id="product"></p>
+            <p id="quotient"></p>
+            <p id="error" class="error"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
